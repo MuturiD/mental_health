@@ -1,0 +1,172 @@
+{
+  "P_majority": {
+    "macro_f1": 0.159,
+    "accuracy": 0.4662,
+    "predicts": "Anxiety"
+  },
+  "P_majority_population_prior": {
+    "macro_f1": 0.159,
+    "accuracy": 0.4662,
+    "predicts": "Anxiety"
+  },
+  "P_tfidf_lr_balanced": {
+    "macro_f1": 0.7586,
+    "accuracy": 0.8332,
+    "per_class": {
+      "Anxiety": {
+        "P": 0.933,
+        "R": 0.842,
+        "F1": 0.885
+      },
+      "Bipolar Disorder": {
+        "P": 0.679,
+        "R": 0.755,
+        "F1": 0.715
+      },
+      "Depression": {
+        "P": 0.845,
+        "R": 0.851,
+        "F1": 0.848
+      },
+      "Schizophrenia": {
+        "P": 0.467,
+        "R": 0.787,
+        "F1": 0.586
+      }
+    }
+  },
+  "P_tfidf_lr_unweighted": {
+    "macro_f1": 0.7652,
+    "accuracy": 0.8369,
+    "per_class": {
+      "Anxiety": {
+        "P": 0.932,
+        "R": 0.846,
+        "F1": 0.887
+      },
+      "Bipolar Disorder": {
+        "P": 0.67,
+        "R": 0.764,
+        "F1": 0.714
+      },
+      "Depression": {
+        "P": 0.843,
+        "R": 0.857,
+        "F1": 0.85
+      },
+      "Schizophrenia": {
+        "P": 0.513,
+        "R": 0.754,
+        "F1": 0.61
+      }
+    }
+  },
+  "P_tfidf_lr_balanced_cues_masked": {
+    "macro_f1": 0.6685,
+    "accuracy": 0.757,
+    "per_class": {
+      "Anxiety": {
+        "P": 0.882,
+        "R": 0.769,
+        "F1": 0.822
+      },
+      "Bipolar Disorder": {
+        "P": 0.532,
+        "R": 0.673,
+        "F1": 0.594
+      },
+      "Depression": {
+        "P": 0.799,
+        "R": 0.775,
+        "F1": 0.787
+      },
+      "Schizophrenia": {
+        "P": 0.358,
+        "R": 0.69,
+        "F1": 0.471
+      }
+    }
+  },
+  "P_tfidf_lr_balanced_5_seeds": {
+    "macro_f1": [
+      0.7589,
+      0.7576,
+      0.7612,
+      0.7597,
+      0.7597
+    ],
+    "mean": 0.7594,
+    "sd": 0.0013
+  },
+  "temporal_tfidf_train_pre2022_test_from_2022_07": {
+    "macro_f1": 0.7795,
+    "accuracy": 0.8362,
+    "per_class": {
+      "Anxiety": {
+        "P": 0.816,
+        "R": 0.887,
+        "F1": 0.85
+      },
+      "Bipolar Disorder": {
+        "P": 0.845,
+        "R": 0.689,
+        "F1": 0.759
+      },
+      "Depression": {
+        "P": 0.863,
+        "R": 0.883,
+        "F1": 0.873
+      },
+      "Schizophrenia": {
+        "P": 0.683,
+        "R": 0.596,
+        "F1": 0.636
+      }
+    },
+    "n_train": 30600,
+    "n_test": 15412,
+    "train_by_class": {
+      "Anxiety": 15000,
+      "Depression": 11275,
+      "Bipolar Disorder": 2920,
+      "Schizophrenia": 1405
+    }
+  },
+  "P_tfidf_lr_balanced_on_test_from_2022_07": {
+    "macro_f1": 0.7755,
+    "accuracy": 0.8324
+  },
+  "B_majority": {
+    "macro_f1": 0.159,
+    "accuracy": 0.4662,
+    "predicts": "Anxiety"
+  },
+  "B_tfidf_lr_balanced": {
+    "macro_f1": 0.7804,
+    "accuracy": 0.8434,
+    "per_class": {
+      "Anxiety": {
+        "P": 0.899,
+        "R": 0.866,
+        "F1": 0.882
+      },
+      "Bipolar Disorder": {
+        "P": 0.759,
+        "R": 0.713,
+        "F1": 0.735
+      },
+      "Depression": {
+        "P": 0.809,
+        "R": 0.888,
+        "F1": 0.846
+      },
+      "Schizophrenia": {
+        "P": 0.787,
+        "R": 0.565,
+        "F1": 0.658
+      }
+    },
+    "n_train": 14000,
+    "n_test": 3001
+  }
+}

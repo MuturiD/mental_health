@@ -1,0 +1,7 @@
+model_a,model_b,n_a_correct_b_wrong,n_b_correct_a_wrong,mcnemar_statistic,p_value,significant,interpretation
+BERT-base,RoBERTa-base,70,106,6.9602,0.008334,True,RoBERTa-base significantly outperforms BERT-base (p<0.05)
+BERT-base,MentalBERT,61,79,2.0643,0.150786,False,No significant difference between BERT-base and MentalBERT (p=0.1508)
+BERT-base,DeBERTa-v3-base,68,120,13.8351,0.0002,True,DeBERTa-v3-base significantly outperforms BERT-base (p<0.05)
+RoBERTa-base,MentalBERT,93,75,1.7202,0.189662,False,No significant difference between RoBERTa-base and MentalBERT (p=0.1897)
+RoBERTa-base,DeBERTa-v3-base,83,99,1.2363,0.266192,False,No significant difference between RoBERTa-base and DeBERTa-v3-base (p=0.2662)
+MentalBERT,DeBERTa-v3-base,67,101,6.4821,0.010896,True,DeBERTa-v3-base significantly outperforms MentalBERT (p<0.05)

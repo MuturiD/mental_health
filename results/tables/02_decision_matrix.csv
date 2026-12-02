@@ -1,0 +1,7 @@
+criterion,weight,BERT-base_score,RoBERTa-base_score,MentalBERT_score,DeBERTa-v3-base_score,rationale
+Macro F1 (empirical),0.3,7.9,8.1,8.0,8.1,"Primary measure of classification quality -- real, measured on this run"
+Domain Pre-training Relevance,0.25,2.0,3.0,9.5,3.0,DAPT on Reddit MH corpora yields direct overlap with target dataset (Gururangan et al. 2020) -- qualitative
+Result Stability (bootstrap),0.15,9.5,8.9,6.0,8.1,Bootstrap std over 30 resamples of the real test predictions -- lower std preferred
+Literature Evidence,0.15,9.5,9.0,6.5,5.5,Breadth and replicability of supporting publications -- qualitative
+Computational Efficiency,0.1,9.4,9.5,9.4,5.0,Measured inference speed and GPU memory on this run
+Pre-training Data Overlap,0.05,1.0,1.0,9.5,1.0,MentalBERT pre-trained on subreddits overlapping this dataset -- qualitative

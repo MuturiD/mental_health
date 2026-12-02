@@ -1,0 +1,14 @@
+# App
+streamlit
+transformers
+torch
+pandas
+pyyaml
+
+# Analysis scripts and tests
+numpy
+scipy
+scikit-learn
+matplotlib
+tokenizers
+pytest

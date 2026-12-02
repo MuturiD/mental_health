@@ -1,0 +1,243 @@
+{
+  "raw_rows": 701787,
+  "raw_columns": [
+    "title",
+    "selftext",
+    "created_utc",
+    "over_18",
+    "subreddit"
+  ],
+  "raw_by_subreddit": {
+    "BPD": 241116,
+    "Anxiety": 173990,
+    "depression": 156972,
+    "mentalillness": 53232,
+    "bipolar": 51112,
+    "schizophrenia": 25365
+  },
+  "missing": {
+    "title_null": 46,
+    "selftext_null": 33691,
+    "selftext_removed_marker": 86876,
+    "selftext_deleted_marker": 9742,
+    "created_utc_null": 0,
+    "over_18_true": 18954
+  },
+  "author_field_present": false,
+  "raw_date_range": [
+    "2010-11-19 21:49:14+00:00",
+    "2022-11-24 01:21:37+00:00"
+  ],
+  "exact_duplicates_removed": 4188,
+  "exact_duplicates_cross_category": 816,
+  "cleaning_steps": [
+    [
+      "raw",
+      {
+        "BPD": 241116,
+        "Anxiety": 173990,
+        "depression": 156972,
+        "mentalillness": 53232,
+        "bipolar": 51112,
+        "schizophrenia": 25365
+      }
+    ],
+    [
+      "mapped_4_subreddits",
+      {
+        "Anxiety": 173990,
+        "Depression": 156972,
+        "Bipolar Disorder": 51112,
+        "Schizophrenia": 25365
+      }
+    ],
+    [
+      "after_min_10_words",
+      {
+        "Anxiety": 167400,
+        "Depression": 135274,
+        "Bipolar Disorder": 40509,
+        "Schizophrenia": 15896
+      }
+    ],
+    [
+      "after_exact_dedup",
+      {
+        "Anxiety": 165446,
+        "Depression": 133590,
+        "Bipolar Disorder": 40347,
+        "Schizophrenia": 15508
+      }
+    ]
+  ],
+  "cleaned_rows": 354891,
+  "cleaned_by_year": {
+    "2020": 8760,
+    "2021": 104471,
+    "2022": 241660
+  },
+  "cleaned_date_range": [
+    "2020-11-24 06:45:34+00:00",
+    "2022-11-24 01:21:37+00:00"
+  ],
+  "benchmark": {
+    "n": 20001,
+    "by_class": {
+      "Anxiety": 9324,
+      "Depression": 7529,
+      "Bipolar Disorder": 2274,
+      "Schizophrenia": 874
+    },
+    "train": 14000,
+    "val": 3000,
+    "test": 3001,
+    "test_by_class": {
+      "Anxiety": 1399,
+      "Depression": 1130,
+      "Bipolar Disorder": 341,
+      "Schizophrenia": 131
+    },
+    "matches_notebook_counts": true
+  },
+  "final_splits": {
+    "train": {
+      "n": 248423,
+      "by_class": {
+        "Anxiety": 115812,
+        "Depression": 93513,
+        "Bipolar Disorder": 28243,
+        "Schizophrenia": 10855
+      }
+    },
+    "val": {
+      "n": 53234,
+      "by_class": {
+        "Anxiety": 24817,
+        "Depression": 20038,
+        "Bipolar Disorder": 6052,
+        "Schizophrenia": 2327
+      }
+    },
+    "test": {
+      "n": 53234,
+      "by_class": {
+        "Anxiety": 24817,
+        "Depression": 20039,
+        "Bipolar Disorder": 6052,
+        "Schizophrenia": 2326
+      }
+    },
+    "total": 354891,
+    "pct": [
+      70.0,
+      15.0,
+      15.0
+    ]
+  },
+  "exact_overlap": {
+    "train_test": 0,
+    "train_val": 0,
+    "val_test": 0
+  },
+  "split_texts_subset_of_cleaned": 0,
+  "benchmark_in_final_test": {
+    "bench_train": 1170,
+    "bench_val": 253,
+    "bench_test": 252
+  },
+  "benchmark_in_final_train": {
+    "bench_train": 11707,
+    "bench_val": 2501,
+    "bench_test": 2501
+  },
+  "production_sample": {
+    "n": 55855,
+    "by_class": {
+      "Anxiety": 15000,
+      "Bipolar Disorder": 15000,
+      "Depression": 15000,
+      "Schizophrenia": 10855
+    },
+    "class_weights_used": {
+      "Anxiety": 0.9309,
+      "Bipolar Disorder": 0.9309,
+      "Depression": 0.9309,
+      "Schizophrenia": 1.2864
+    },
+    "class_share_pct": {
+      "Anxiety": 26.86,
+      "Bipolar Disorder": 26.86,
+      "Depression": 26.86,
+      "Schizophrenia": 19.43
+    }
+  },
+  "train_split_class_weights_if_full": {
+    "Anxiety": 0.5363,
+    "Bipolar Disorder": 2.199,
+    "Depression": 0.6641,
+    "Schizophrenia": 5.7214
+  },
+  "test_class_share_pct": {
+    "Anxiety": 46.62,
+    "Depression": 37.64,
+    "Bipolar Disorder": 11.37,
+    "Schizophrenia": 4.37
+  },
+  "near_duplicate": {
+    "test_posts_normalised_text_in_train": 56,
+    "test_posts_first25words_in_train": 219,
+    "test_posts_normalised_text_in_production_sample": 30,
+    "test_posts_first25words_in_production_sample": 81,
+    "tfidf_nn_2000_test_vs_prod": {
+      "max_cos_ge_0.9": 9,
+      "max_cos_ge_0.8": 15,
+      "max_cos_ge_0.7": 16,
+      "median_max_cos": 0.281
+    }
+  },
+  "cue_rate_pct_test": {
+    "Anxiety": {
+      "Anxiety": 73.0,
+      "Bipolar Disorder": 10.0,
+      "Depression": 11.7,
+      "Schizophrenia": 6.3
+    },
+    "Depression": {
+      "Anxiety": 9.5,
+      "Bipolar Disorder": 25.0,
+      "Depression": 38.2,
+      "Schizophrenia": 5.2
+    },
+    "Bipolar Disorder": {
+      "Anxiety": 0.7,
+      "Bipolar Disorder": 52.4,
+      "Depression": 1.2,
+      "Schizophrenia": 2.8
+    },
+    "Schizophrenia": {
+      "Anxiety": 0.8,
+      "Bipolar Disorder": 5.6,
+      "Depression": 0.6,
+      "Schizophrenia": 39.7
+    }
+  },
+  "subreddit_mention_pct_test": 0.11,
+  "truncation_mentalbert_test": {
+    "pct_over_256": 21.0,
+    "pct_over_512": 5.1,
+    "median_tokens": 126,
+    "p90_tokens": 381,
+    "by_class_pct_over_256": {
+      "Anxiety": 21.4,
+      "Bipolar Disorder": 15.7,
+      "Depression": 23.0,
+      "Schizophrenia": 12.2
+    }
+  },
+  "test_by_year": {
+    "2020": 1302,
+    "2021": 15671,
+    "2022": 36261
+  },
+  "test_after_2021_10_15": 42216
+}

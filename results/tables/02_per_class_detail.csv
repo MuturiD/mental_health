@@ -1,0 +1,5 @@
+Category,RoBERTa-base P,RoBERTa-base R,RoBERTa-base F1,DeBERTa-v3-base P,DeBERTa-v3-base R,DeBERTa-v3-base F1
+Anxiety,0.933,0.883,0.907,0.921,0.904,0.912
+Bipolar Disorder,0.716,0.827,0.767,0.792,0.748,0.769
+Depression,0.872,0.877,0.874,0.873,0.888,0.881
+Schizophrenia,0.651,0.725,0.686,0.611,0.733,0.667

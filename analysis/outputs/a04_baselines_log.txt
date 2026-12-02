@@ -1,0 +1,11 @@
+P balanced 0.7586 159
+P unweighted 0.7652
+P masked 0.6685
+seed 1 0.7589
+seed 2 0.7576
+seed 3 0.7612
+seed 4 0.7597
+seed 5 0.7597
+temporal 0.7795
+B 0.7804
+done 2532 s

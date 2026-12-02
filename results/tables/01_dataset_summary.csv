@@ -1,0 +1,5 @@
+category,posts,avg_words,median_words,severity_weight,class_weight
+Anxiety,165446,162.1,118.0,1.5,0.5363
+Bipolar Disorder,40347,128.4,88.0,2.0,2.199
+Depression,133590,163.2,110.0,1.5,0.6641
+Schizophrenia,15508,105.1,56.0,2.5,5.7214

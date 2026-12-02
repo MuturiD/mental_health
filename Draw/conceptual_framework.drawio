@@ -1,0 +1,40 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="conceptual-framework" name="Conceptual Framework">
+    <mxGraphModel dx="1046" dy="915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=light-dark(#000000,#000000);fillColor=none;align=center;verticalAlign=middle;fontFamily=Georgia;fontSize=20;fontStyle=1;fontColor=light-dark(#1F2937,#000000);labelBackgroundColor=none;" value="Figure 2.1: Conceptual Framework" vertex="1">
+          <mxGeometry height="35" width="600" x="250" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="candidate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#000000);strokeWidth=2;fontFamily=Georgia;fontSize=17;fontColor=light-dark(#1F2937,#000000);align=center;verticalAlign=middle;spacing=8;labelBackgroundColor=none;" value="&lt;b&gt;Candidate&lt;br&gt;Architectures&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;BERT · RoBERTa&lt;br&gt;MentalBERT · DeBERTa-v3&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="260" x="20" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="properties" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#000000);strokeWidth=2;fontFamily=Georgia;fontSize=17;fontColor=light-dark(#1F2937,#000000);align=center;verticalAlign=middle;spacing=8;labelBackgroundColor=none;" value="&lt;b&gt;Model &amp;amp; Data&lt;br&gt;Properties&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Domain pre-training relevance&lt;br&gt;Class-imbalance weighting&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="260" x="20" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="finetune" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#000000);strokeWidth=2;fontFamily=Georgia;fontSize=17;fontColor=light-dark(#1F2937,#000000);align=center;verticalAlign=middle;spacing=8;labelBackgroundColor=none;" value="&lt;b&gt;Fine-Tuning&lt;br&gt;Process&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Identical hyperparameters&lt;br&gt;(Section 3.9.2)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="220" x="340" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="performance" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#000000);strokeWidth=2;fontFamily=Georgia;fontSize=17;fontColor=light-dark(#1F2937,#000000);align=center;verticalAlign=middle;spacing=8;labelBackgroundColor=none;" value="&lt;b&gt;Classification&lt;br&gt;Performance&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Macro F1 · Accuracy&lt;br&gt;Precision · Recall&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="220" x="600" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="deployment" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#000000);strokeWidth=2;fontFamily=Georgia;fontSize=17;fontColor=light-dark(#1F2937,#000000);align=center;verticalAlign=middle;spacing=8;labelBackgroundColor=none;" value="&lt;b&gt;Selection &amp;amp;&lt;br&gt;Deployment&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Weighted decision&lt;br&gt;matrix → web app&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="220" x="860" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="candidate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#000000);strokeWidth=2;endArrow=block;endFill=1;labelBackgroundColor=none;fontColor=light-dark(#1F2937,#000000);" target="finetune" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="properties" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#000000);strokeWidth=2;endArrow=block;endFill=1;labelBackgroundColor=none;fontColor=light-dark(#1F2937,#000000);" target="finetune" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="finetune" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#000000);strokeWidth=2;endArrow=block;endFill=1;labelBackgroundColor=none;fontColor=light-dark(#1F2937,#000000);" target="performance" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="performance" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#000000);strokeWidth=2;endArrow=block;endFill=1;labelBackgroundColor=none;fontColor=light-dark(#1F2937,#000000);" target="deployment" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

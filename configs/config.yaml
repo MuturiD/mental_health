@@ -1,0 +1,111 @@
+# ============================================================
+# Mental Health NLP Pipeline — Project Configuration
+# Cooperative University of Kenya — MSc Research Project
+# ============================================================
+
+project:
+  name: "Community Mental Health NLP Pipeline"
+  author: "Dave"
+  institution: "Cooperative University of Kenya"
+  dataset: "Mental Disorders Identification (Reddit NLP) — Kaggle"
+  dataset_url: "https://www.kaggle.com/datasets/kamaruladha/mental-disorders-identification-reddit-nlp"
+
+# ── Paths ─────────────────────────────────────────────────────
+paths:
+  raw_data:      "data/raw/reddit_mental_health.csv"
+  processed:     "data/processed/posts_cleaned.csv"
+  classified:    "data/classified/posts_classified.csv"
+  aggregated:    "data/aggregated/weekly_cmhi.csv"
+  forecasts:     "data/forecasts/"
+  figures:       "reports/figures/"
+  tables:        "reports/tables/"
+  checkpoints:   "models/checkpoints/"
+  results:       "models/results/"
+
+# ── Dataset ───────────────────────────────────────────────────
+dataset:
+  columns:
+    - title
+    - selftext
+    - subreddit
+    - created_utc
+    - over_18
+  min_word_count: 10
+  test_size: 0.15
+  val_size: 0.15
+  random_state: 42
+
+# ── Category mapping (subreddit → label) ──────────────────────
+# NOTE: the real Kaggle dataset (kamaruladha/mental-disorders-identification-reddit-nlp)
+# contains exactly 6 subreddits: BPD, Anxiety, depression, mentalillness, bipolar,
+# schizophrenia. Only 4 map to a usable category below -- 'BPD' and 'mentalillness'
+# are left unmapped by design (rows with no mapping are dropped during cleaning).
+# Verified directly against data/raw/mental_disorders_reddit.csv on 2026-09-12.
+category_map:
+  depression:       "Depression"
+  Anxiety:          "Anxiety"
+  bipolar:          "Bipolar Disorder"
+  schizophrenia:    "Schizophrenia"
+
+# ── Severity weights (WHO GBD informed) ───────────────────────
+severity_weights:
+  Schizophrenia:         2.5
+  Bipolar Disorder:      2.0
+  Depression:            1.5
+  Anxiety:               1.5
+
+# ── Models ────────────────────────────────────────────────────
+models:
+  candidates:
+    - name: "BERT-base"
+      hf_id: "bert-base-uncased"
+      reference: "Devlin et al. (2019)"
+    - name: "RoBERTa-base"
+      hf_id: "roberta-base"
+      reference: "Liu et al. (2019)"
+    - name: "MentalBERT"
+      hf_id: "mental/mental-bert-base-uncased"
+      reference: "Ji et al. (2022)"
+    - name: "DeBERTa-v3-base"
+      hf_id: "microsoft/deberta-v3-base"
+      reference: "He et al. (2021)"
+
+# ── Fine-tuning hyperparameters ───────────────────────────────
+training:
+  learning_rate:      2.0e-5
+  warmup_ratio:       0.10
+  batch_size:         16
+  grad_accumulation:  2
+  max_seq_length:     256
+  num_epochs:         3
+  early_stopping:     2
+  weight_decay:       0.01
+  optimizer:          "AdamW"
+  loss:               "cross_entropy_weighted"
+  metric:             "macro_f1"
+  cv_folds:           5
+  confidence_threshold: 0.60
+
+# ── CMHI formula weights ──────────────────────────────────────
+cmhi:
+  alpha: 0.5    # post volume weight
+  beta:  0.4    # intensity sum weight
+  gamma: 0.1    # confidence mean weight
+  surge_threshold: 25.0   # % WoW increase = surge
+
+# ── Forecasting ───────────────────────────────────────────────
+forecasting:
+  forecast_weeks: 8
+  models: ["ARIMA", "Prophet"]
+  arima_grid:
+    p: [0, 1, 2, 3]
+    d: [0, 1]
+    q: [0, 1, 2, 3]
+  alert_thresholds:
+    watch:    15.0
+    warning:  25.0
+    critical: 40.0
+  high_risk_categories:
+    - "Schizophrenia"
+    - "Bipolar Disorder"
+  high_risk_reduction: 0.6   # multiply thresholds by this for high-risk categories

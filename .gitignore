@@ -1,0 +1,50 @@
+# --- Model weights and binaries (too large for git; keep a copy elsewhere) ---
+model/*.safetensors
+model/*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# --- Python / tooling caches ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+
+# --- Streamlit secrets (config.toml is tracked) ---
+.streamlit/secrets.toml
+
+# --- Office lock and temp files ---
+~$*
+~WRL*.tmp
+*.tmp
+
+# --- Personal / administrative documents (keep out of version control) ---
+*.eml
+*fee statement*
+*SIGNED*
+*signed*
+*nacosti*
+*NACOSTI*
+*Acceptance and payment*
+
+# --- OS clutter ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- draw.io backups ---
+.$*
+*.bkp
+*.dtmp
+
+# --- Thesis documents and university paperwork: kept local, not published ---
+docs/
+*.docx
+*.pptx
+*.pdf

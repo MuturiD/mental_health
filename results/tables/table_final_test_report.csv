@@ -1,0 +1,8 @@
+,precision,recall,f1-score,support
+Anxiety,0.9438,0.8746,0.9079,24817.0
+Bipolar Disorder,0.7576,0.7953,0.776,6052.0
+Depression,0.8749,0.8724,0.8737,20039.0
+Schizophrenia,0.5029,0.8431,0.63,2326.0
+accuracy,0.8634,0.8634,0.8634,0.8634
+macro avg,0.7698,0.8464,0.7969,53234.0
+weighted avg,0.8774,0.8634,0.8679,53234.0

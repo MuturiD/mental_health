@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 4318.27it/s]
+val 6000
+  32/6,000  31.8 posts/s
+  3,232/6,000  5.3 posts/s
+val {'n': 6000, 'seconds': 2173.8, 'posts_per_s': 2.8, 'accuracy': 0.8653}
+test 15000
+  32/15,000  24.1 posts/s
+  3,232/15,000  9.4 posts/s
+  6,432/15,000  5.9 posts/s
+  9,632/15,000  4.3 posts/s
+  12,832/15,000  3.3 posts/s
+test {'n': 15000, 'seconds': 4870.1, 'posts_per_s': 3.1, 'accuracy': 0.8679}

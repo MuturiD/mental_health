@@ -1,0 +1,10 @@
+[browser]
+# Do not send usage statistics to Streamlit (examiner correction 12/15: demonstrate no telemetry).
+gatherUsageStats = false
+
+[server]
+# Local proof-of-concept only.
+headless = true
+
+[logger]
+level = "error"

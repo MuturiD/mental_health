@@ -1,0 +1,353 @@
+{
+  "mcnemar": [
+    {
+      "model_a": "BERT-base",
+      "model_b": "RoBERTa-base",
+      "n": 3001,
+      "b_A_right_B_wrong": 70,
+      "c_B_right_A_wrong": 106,
+      "discordant": 176,
+      "chi2_cc": 6.96,
+      "p_cc": 0.0083,
+      "p_exact": 0.0082,
+      "acc_diff_B_minus_A": 0.012,
+      "ci_low": 0.0033,
+      "ci_high": 0.0206,
+      "odds_ratio_c_over_b": 1.51,
+      "p_exact_holm": 0.0408,
+      "significant_holm_0.05": true
+    },
+    {
+      "model_a": "BERT-base",
+      "model_b": "MentalBERT",
+      "n": 3001,
+      "b_A_right_B_wrong": 61,
+      "c_B_right_A_wrong": 79,
+      "discordant": 140,
+      "chi2_cc": 2.064,
+      "p_cc": 0.1508,
+      "p_exact": 0.1505,
+      "acc_diff_B_minus_A": 0.006,
+      "ci_low": -0.0017,
+      "ci_high": 0.0137,
+      "odds_ratio_c_over_b": 1.3,
+      "p_exact_holm": 0.4516,
+      "significant_holm_0.05": false
+    },
+    {
+      "model_a": "BERT-base",
+      "model_b": "DeBERTa-v3-base",
+      "n": 3001,
+      "b_A_right_B_wrong": 68,
+      "c_B_right_A_wrong": 120,
+      "discordant": 188,
+      "chi2_cc": 13.835,
+      "p_cc": 0.0002,
+      "p_exact": 0.0002,
+      "acc_diff_B_minus_A": 0.0173,
+      "ci_low": 0.0084,
+      "ci_high": 0.0263,
+      "odds_ratio_c_over_b": 1.76,
+      "p_exact_holm": 0.0011,
+      "significant_holm_0.05": true
+    },
+    {
+      "model_a": "RoBERTa-base",
+      "model_b": "MentalBERT",
+      "n": 3001,
+      "b_A_right_B_wrong": 93,
+      "c_B_right_A_wrong": 75,
+      "discordant": 168,
+      "chi2_cc": 1.72,
+      "p_cc": 0.1897,
+      "p_exact": 0.1895,
+      "acc_diff_B_minus_A": -0.006,
+      "ci_low": -0.0145,
+      "ci_high": 0.0025,
+      "odds_ratio_c_over_b": 0.81,
+      "p_exact_holm": 0.4516,
+      "significant_holm_0.05": false
+    },
+    {
+      "model_a": "RoBERTa-base",
+      "model_b": "DeBERTa-v3-base",
+      "n": 3001,
+      "b_A_right_B_wrong": 83,
+      "c_B_right_A_wrong": 99,
+      "discordant": 182,
+      "chi2_cc": 1.236,
+      "p_cc": 0.2662,
+      "p_exact": 0.2661,
+      "acc_diff_B_minus_A": 0.0053,
+      "ci_low": -0.0035,
+      "ci_high": 0.0141,
+      "odds_ratio_c_over_b": 1.19,
+      "p_exact_holm": 0.4516,
+      "significant_holm_0.05": false
+    },
+    {
+      "model_a": "MentalBERT",
+      "model_b": "DeBERTa-v3-base",
+      "n": 3001,
+      "b_A_right_B_wrong": 67,
+      "c_B_right_A_wrong": 101,
+      "discordant": 168,
+      "chi2_cc": 6.482,
+      "p_cc": 0.0109,
+      "p_exact": 0.0107,
+      "acc_diff_B_minus_A": 0.0113,
+      "ci_low": 0.0029,
+      "ci_high": 0.0198,
+      "odds_ratio_c_over_b": 1.51,
+      "p_exact_holm": 0.0427,
+      "significant_holm_0.05": true
+    }
+  ],
+  "scenarios": {
+    "S0 original (6 criteria)": {
+      "weights": [
+        0.3,
+        0.25,
+        0.15,
+        0.15,
+        0.1,
+        0.05
+      ],
+      "totals": {
+        "BERT-base": 6.71,
+        "RoBERTa-base": 6.865,
+        "MentalBERT": 8.065,
+        "DeBERTa-v3-base": 5.77
+      },
+      "winner": "MentalBERT"
+    },
+    "S1 overlap removed, renormalised": {
+      "weights": [
+        0.316,
+        0.263,
+        0.158,
+        0.158,
+        0.105,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 7.011,
+        "RoBERTa-base": 7.174,
+        "MentalBERT": 7.989,
+        "DeBERTa-v3-base": 6.021
+      },
+      "winner": "MentalBERT"
+    },
+    "S2 overlap merged into domain (5 criteria)": {
+      "weights": [
+        0.3,
+        0.3,
+        0.15,
+        0.15,
+        0.1,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 6.76,
+        "RoBERTa-base": 6.965,
+        "MentalBERT": 8.065,
+        "DeBERTa-v3-base": 5.87
+      },
+      "winner": "MentalBERT"
+    },
+    "S3 equal weights, 5 criteria (no overlap)": {
+      "weights": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 7.66,
+        "RoBERTa-base": 7.7,
+        "MentalBERT": 7.88,
+        "DeBERTa-v3-base": 5.94
+      },
+      "winner": "MentalBERT"
+    },
+    "S4 empirical only (Macro F1)": {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 7.9,
+        "RoBERTa-base": 8.1,
+        "MentalBERT": 8.0,
+        "DeBERTa-v3-base": 8.1
+      },
+      "winner": "RoBERTa-base"
+    },
+    "S5 empirical + stability + efficiency": {
+      "weights": [
+        0.545,
+        0.0,
+        0.273,
+        0.0,
+        0.182,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 8.609,
+        "RoBERTa-base": 8.573,
+        "MentalBERT": 7.709,
+        "DeBERTa-v3-base": 7.536
+      },
+      "winner": "BERT-base"
+    },
+    "S6 domain halved, no overlap": {
+      "weights": [
+        0.364,
+        0.152,
+        0.182,
+        0.182,
+        0.121,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 7.77,
+        "RoBERTa-base": 7.806,
+        "MentalBERT": 7.761,
+        "DeBERTa-v3-base": 6.479
+      },
+      "winner": "RoBERTa-base"
+    },
+    "S7 Macro F1 0.50, no overlap": {
+      "weights": [
+        0.5,
+        0.15,
+        0.1,
+        0.15,
+        0.1,
+        0.0
+      ],
+      "totals": {
+        "BERT-base": 7.565,
+        "RoBERTa-base": 7.69,
+        "MentalBERT": 7.94,
+        "DeBERTa-v3-base": 6.635
+      },
+      "winner": "MentalBERT"
+    },
+    "S4b empirical only, unrounded Macro F1": {
+      "totals": {
+        "BERT-base": 7.88,
+        "RoBERTa-base": 8.087,
+        "MentalBERT": 7.973,
+        "DeBERTa-v3-base": 8.072
+      },
+      "winner": "RoBERTa-base"
+    }
+  },
+  "revised_matrix": {
+    "weights": {
+      "Macro F1": 0.3158,
+      "Domain relevance": 0.2632,
+      "Stability": 0.1579,
+      "Literature": 0.1579,
+      "Efficiency": 0.1053
+    },
+    "totals": {
+      "BERT-base": 7.004,
+      "RoBERTa-base": 7.17,
+      "MentalBERT": 7.981,
+      "DeBERTa-v3-base": 6.012
+    },
+    "winner": "MentalBERT"
+  },
+  "one_at_a_time_sweep_revised": {
+    "Macro F1": {
+      "base_weight": 0.3158,
+      "rank1_changes_at": [
+        [
+          0.9175,
+          "MentalBERT",
+          "RoBERTa-base"
+        ]
+      ]
+    },
+    "Domain relevance": {
+      "base_weight": 0.2632,
+      "rank1_changes_at": [
+        [
+          0.1175,
+          "BERT-base",
+          "RoBERTa-base"
+        ],
+        [
+          0.16,
+          "RoBERTa-base",
+          "MentalBERT"
+        ]
+      ]
+    },
+    "Stability": {
+      "base_weight": 0.1579,
+      "rank1_changes_at": [
+        [
+          0.3425,
+          "MentalBERT",
+          "BERT-base"
+        ]
+      ]
+    },
+    "Literature": {
+      "base_weight": 0.1579,
+      "rank1_changes_at": [
+        [
+          0.365,
+          "MentalBERT",
+          "RoBERTa-base"
+        ],
+        [
+          0.3675,
+          "RoBERTa-base",
+          "BERT-base"
+        ]
+      ]
+    },
+    "Efficiency": {
+      "base_weight": 0.1053,
+      "rank1_changes_at": [
+        [
+          0.9025,
+          "MentalBERT",
+          "RoBERTa-base"
+        ]
+      ]
+    }
+  },
+  "monte_carlo_uniform_revised": {
+    "MentalBERT": 0.4813,
+    "BERT-base": 0.434,
+    "RoBERTa-base": 0.0847
+  },
+  "monte_carlo_constrained_revised": {
+    "rule": "Macro F1 weight >= 0.25 and every weight >= 0.05",
+    "n": 9164,
+    "wins": {
+      "MentalBERT": 0.4927,
+      "BERT-base": 0.298,
+      "RoBERTa-base": 0.2093
+    },
+    "MentalBERT_win_rate_by_domain_weight": {
+      "0.05-0.10": 0.03,
+      "0.10-0.15": 0.3,
+      "0.15-0.20": 0.776,
+      "0.20-0.25": 0.998,
+      "0.25-0.35": 1.0,
+      "0.35-0.70": 1.0
+    }
+  }
+}

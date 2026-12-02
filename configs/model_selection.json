@@ -1,0 +1,57 @@
+{
+  "selected_model": "MentalBERT",
+  "challenger_model": "RoBERTa-base",
+  "rankings": [
+    "MentalBERT",
+    "RoBERTa-base",
+    "BERT-base",
+    "DeBERTa-v3-base"
+  ],
+  "selection_scores": {
+    "BERT-base": 6.71,
+    "RoBERTa-base": 6.865,
+    "MentalBERT": 8.065,
+    "DeBERTa-v3-base": 5.77
+  },
+  "metrics": {
+    "BERT-base": {
+      "macro_f1": 0.788,
+      "accuracy": 0.8554,
+      "cv_f1_mean": 0.7865,
+      "cv_f1_std": 0.0076
+    },
+    "RoBERTa-base": {
+      "macro_f1": 0.8087,
+      "accuracy": 0.8674,
+      "cv_f1_mean": 0.8063,
+      "cv_f1_std": 0.0081
+    },
+    "MentalBERT": {
+      "macro_f1": 0.7973,
+      "accuracy": 0.8614,
+      "cv_f1_mean": 0.7946,
+      "cv_f1_std": 0.0101
+    },
+    "DeBERTa-v3-base": {
+      "macro_f1": 0.8072,
+      "accuracy": 0.8727,
+      "cv_f1_mean": 0.8048,
+      "cv_f1_std": 0.0086
+    }
+  },
+  "label_index": {
+    "Anxiety": 0,
+    "Bipolar Disorder": 1,
+    "Depression": 2,
+    "Schizophrenia": 3
+  },
+  "categories": [
+    "Anxiety",
+    "Bipolar Disorder",
+    "Depression",
+    "Schizophrenia"
+  ],
+  "sample_size": 20001,
+  "full_cleaned_size": 354891,
+  "source": "Reconstructed from real cell outputs in 02_systematic_review_benchmarking successful.ipynb (run on Colab, Tesla T4). NOTE: only 4 real categories exist in the raw Kaggle dataset (BPD and mentalillness subreddits are unmapped) -- see chat for details."
+}

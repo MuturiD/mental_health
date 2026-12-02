@@ -1,0 +1,17 @@
+{
+  "temperature": 1.22,
+  "log_prior_ratio": {
+    "Anxiety": 0.6231,
+    "Bipolar Disorder": -0.788,
+    "Depression": 0.4093,
+    "Schizophrenia": -1.7442
+  },
+  "abstain_threshold": 0.6,
+  "categories": [
+    "Anxiety",
+    "Bipolar Disorder",
+    "Depression",
+    "Schizophrenia"
+  ],
+  "source": "analysis/scripts/a05_calibration_thresholds.py - fitted on a 6,000-post random validation sample"
+}

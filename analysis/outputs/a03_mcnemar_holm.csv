@@ -1,0 +1,7 @@
+model_a,model_b,n,b_A_right_B_wrong,c_B_right_A_wrong,discordant,chi2_cc,p_cc,p_exact,acc_diff_B_minus_A,ci_low,ci_high,odds_ratio_c_over_b,p_exact_holm,significant_holm_0.05
+BERT-base,RoBERTa-base,3001,70,106,176,6.96,0.0083,0.0082,0.012,0.0033,0.0206,1.51,0.0408,True
+BERT-base,MentalBERT,3001,61,79,140,2.064,0.1508,0.1505,0.006,-0.0017,0.0137,1.3,0.4516,False
+BERT-base,DeBERTa-v3-base,3001,68,120,188,13.835,0.0002,0.0002,0.0173,0.0084,0.0263,1.76,0.0011,True
+RoBERTa-base,MentalBERT,3001,93,75,168,1.72,0.1897,0.1895,-0.006,-0.0145,0.0025,0.81,0.4516,False
+RoBERTa-base,DeBERTa-v3-base,3001,83,99,182,1.236,0.2662,0.2661,0.0053,-0.0035,0.0141,1.19,0.4516,False
+MentalBERT,DeBERTa-v3-base,3001,67,101,168,6.482,0.0109,0.0107,0.0113,0.0029,0.0198,1.51,0.0427,True
