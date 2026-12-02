@@ -48,3 +48,6 @@ docs/
 *.docx
 *.pptx
 *.pdf
+
+# Small training-arguments file is published (Appendix II cites it)
+!model/training_args.bin
